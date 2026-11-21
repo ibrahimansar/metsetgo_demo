@@ -1,0 +1,485 @@
+{
+ "materials": [
+  {
+   "MATERIAL": "000000000000200101",
+   "MATL_DESC": "Pedicle Screw Driver T25",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200101",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000200102",
+   "MATL_DESC": "Rod Bender Pro",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200102",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000200103",
+   "MATL_DESC": "Bone Awl Curved",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200103",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000200104",
+   "MATL_DESC": "Torque Wrench 12Nm",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200104",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000200105",
+   "MATL_DESC": "Cervical Drill Guide",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200105",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000200106",
+   "MATL_DESC": "Tibial Alignment Jig",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200106",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000200107",
+   "MATL_DESC": "Femoral Sizer",
+   "MATL_TYPE": "ZINS",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340200107",
+   "PRICE": "0.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300201",
+   "MATL_DESC": "Polyaxial Pedicle Screw 6.5 x 45",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300201",
+   "PRICE": "410.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300202",
+   "MATL_DESC": "Titanium Rod 5.5 x 120",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300202",
+   "PRICE": "260.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300203",
+   "MATL_DESC": "Locking Cap",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300203",
+   "PRICE": "85.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300204",
+   "MATL_DESC": "Anterior Cervical Plate 2-Level",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300204",
+   "PRICE": "1450.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300205",
+   "MATL_DESC": "Cervical Screw 4.0 x 14",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300205",
+   "PRICE": "120.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300206",
+   "MATL_DESC": "Knee Femoral Component Size 5",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "",
+   "SERNP": "ZSER",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300206",
+   "PRICE": "3200.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000300207",
+   "MATL_DESC": "Tibial Insert 10mm",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340300207",
+   "PRICE": "980.00",
+   "CURRENCY": "EUR"
+  },
+  {
+   "MATERIAL": "000000000000399999",
+   "MATL_DESC": "",
+   "MATL_TYPE": "ZIMP",
+   "BASE_UOM": "ST",
+   "BATCH_MGMT": "X",
+   "SERNP": "",
+   "MANUFACTURER": "Acme Orthopaedics GmbH",
+   "EAN_UPC": "04012340399999",
+   "PRICE": "10.00",
+   "CURRENCY": "EUR"
+  }
+ ],
+ "kits": [
+  {
+   "MATNR": "000000000000900001",
+   "MAKTX": "Lumbar Fusion Set",
+   "SPART": "SP",
+   "LTEXT": "Posterior lumbar interbody fusion, single level.",
+   "ZZ_TAT": "3"
+  },
+  {
+   "MATNR": "000000000000900002",
+   "MAKTX": "ACDF Cervical Set",
+   "SPART": "SP",
+   "LTEXT": "Anterior cervical discectomy and fusion.",
+   "ZZ_TAT": "2"
+  },
+  {
+   "MATNR": "000000000000900003",
+   "MAKTX": "Total Knee System",
+   "SPART": "KN",
+   "LTEXT": "Cruciate retaining primary knee.",
+   "ZZ_TAT": "4"
+  }
+ ],
+ "boms": {
+  "000000000000900001": [
+   {
+    "ITEM_NO": "0010",
+    "COMPONENT": "000000000000200101",
+    "COMP_QTY": "2.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Pedicle Screw Driver T25",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0020",
+    "COMPONENT": "000000000000200102",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Rod Bender Pro",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0030",
+    "COMPONENT": "000000000000200103",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Bone Awl Curved",
+    "ZZ_CRITICAL": ""
+   },
+   {
+    "ITEM_NO": "0040",
+    "COMPONENT": "000000000000200104",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Torque Wrench 12Nm",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0050",
+    "COMPONENT": "000000000000300201",
+    "COMP_QTY": "8.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Polyaxial Pedicle Screw 6.5 x 45",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0060",
+    "COMPONENT": "000000000000300202",
+    "COMP_QTY": "2.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Titanium Rod 5.5 x 120",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0070",
+    "COMPONENT": "000000000000300203",
+    "COMP_QTY": "8.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Locking Cap",
+    "ZZ_CRITICAL": "X"
+   }
+  ],
+  "000000000000900002": [
+   {
+    "ITEM_NO": "0010",
+    "COMPONENT": "000000000000200105",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Cervical Drill Guide",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0020",
+    "COMPONENT": "000000000000200104",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Torque Wrench 12Nm",
+    "ZZ_CRITICAL": ""
+   },
+   {
+    "ITEM_NO": "0030",
+    "COMPONENT": "000000000000300204",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Anterior Cervical Plate 2-Level",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0040",
+    "COMPONENT": "000000000000300205",
+    "COMP_QTY": "6.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Cervical Screw 4.0 x 14",
+    "ZZ_CRITICAL": "X"
+   }
+  ],
+  "000000000000900003": [
+   {
+    "ITEM_NO": "0010",
+    "COMPONENT": "000000000000200106",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Tibial Alignment Jig",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0020",
+    "COMPONENT": "000000000000200107",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Femoral Sizer",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0030",
+    "COMPONENT": "000000000000300206",
+    "COMP_QTY": "1.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Knee Femoral Component Size 5",
+    "ZZ_CRITICAL": "X"
+   },
+   {
+    "ITEM_NO": "0040",
+    "COMPONENT": "000000000000300207",
+    "COMP_QTY": "2.000",
+    "COMP_UNIT": "ST",
+    "OBJECT_DESC": "Tibial Insert 10mm",
+    "ZZ_CRITICAL": "X"
+   }
+  ]
+ },
+ "customers": [
+  {
+   "CUSTOMER": "0000100001",
+   "NAME": "Charité Universitätsmedizin Berlin",
+   "CITY": "Berlin",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZHOS",
+   "PARENT_CUSTOMER": ""
+  },
+  {
+   "CUSTOMER": "0000100002",
+   "NAME": "Klinikum rechts der Isar",
+   "CITY": "München",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZHOS",
+   "PARENT_CUSTOMER": ""
+  },
+  {
+   "CUSTOMER": "0000100003",
+   "NAME": "Universitätsklinikum Hamburg-Eppendorf",
+   "CITY": "Hamburg",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZHOS",
+   "PARENT_CUSTOMER": ""
+  },
+  {
+   "CUSTOMER": "0000200001",
+   "NAME": "Dr. med. Katrin Vogel",
+   "CITY": "Berlin",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZSUR",
+   "PARENT_CUSTOMER": "0000100001"
+  },
+  {
+   "CUSTOMER": "0000200002",
+   "NAME": "Prof. Dr. Jonas Weber",
+   "CITY": "München",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZSUR",
+   "PARENT_CUSTOMER": "0000100002"
+  },
+  {
+   "CUSTOMER": "0000200003",
+   "NAME": "Dr. Lena Hoffmann",
+   "CITY": "Hamburg",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZSUR",
+   "PARENT_CUSTOMER": "0000100003"
+  },
+  {
+   "CUSTOMER": "0000200004",
+   "NAME": "Dr. Felix Braun",
+   "CITY": "Berlin",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZSUR",
+   "PARENT_CUSTOMER": "0000100001"
+  },
+  {
+   "CUSTOMER": "0000300001",
+   "NAME": "Markus Schneider",
+   "CITY": "Berlin",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZREP",
+   "PARENT_CUSTOMER": ""
+  },
+  {
+   "CUSTOMER": "0000300002",
+   "NAME": "Anna Fischer",
+   "CITY": "München",
+   "POSTL_COD1": "10117",
+   "STREET": "",
+   "COUNTRYISO": "DE",
+   "KTOKD": "ZREP",
+   "PARENT_CUSTOMER": ""
+  }
+ ],
+ "stock": [
+  {
+   "MATNR": "000000000000300201",
+   "WERKS": "1000",
+   "LGORT": "0001",
+   "LABST": "240.000",
+   "SPEME": "16.000"
+  },
+  {
+   "MATNR": "000000000000300202",
+   "WERKS": "1000",
+   "LGORT": "0001",
+   "LABST": "120.000",
+   "SPEME": "4.000"
+  },
+  {
+   "MATNR": "000000000000300203",
+   "WERKS": "1000",
+   "LGORT": "0001",
+   "LABST": "400.000",
+   "SPEME": "0.000"
+  },
+  {
+   "MATNR": "000000000000300204",
+   "WERKS": "1000",
+   "LGORT": "0001",
+   "LABST": "18.000",
+   "SPEME": "1.000"
+  },
+  {
+   "MATNR": "000000000000300205",
+   "WERKS": "1000",
+   "LGORT": "0001",
+   "LABST": "150.000",
+   "SPEME": "10.000"
+  },
+  {
+   "MATNR": "000000000000300206",
+   "WERKS": "1100",
+   "LGORT": "0001",
+   "LABST": "6.000",
+   "SPEME": "0.000"
+  },
+  {
+   "MATNR": "000000000000300207",
+   "WERKS": "1100",
+   "LGORT": "0001",
+   "LABST": "14.000",
+   "SPEME": "2.000"
+  },
+  {
+   "MATNR": "000000000000300201",
+   "WERKS": "1100",
+   "LGORT": "0001",
+   "LABST": "60.000",
+   "SPEME": "0.000"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[
+  {"materialId":"IMP-5001","plant":"WH-SOUTH","quantityOnHand":240,"quantityBlocked":16},
+  {"materialId":"IMP-5002","plant":"WH-SOUTH","quantityOnHand":198,"quantityBlocked":8},
+  {"materialId":"IMP-5003","plant":"WH-SOUTH","quantityOnHand":120,"quantityBlocked":0},
+  {"materialId":"IMP-5004","plant":"WH-SOUTH","quantityOnHand":96,"quantityBlocked":4},
+  {"materialId":"IMP-5005","plant":"WH-SOUTH","quantityOnHand":480,"quantityBlocked":32},
+  {"materialId":"IMP-5006","plant":"WH-SOUTH","quantityOnHand":54,"quantityBlocked":0},
+  {"materialId":"IMP-6001","plant":"WH-SOUTH","quantityOnHand":36,"quantityBlocked":3},
+  {"materialId":"IMP-6002","plant":"WH-SOUTH","quantityOnHand":210,"quantityBlocked":12},
+  {"materialId":"IMP-7001","plant":"WH-NORTH","quantityOnHand":18,"quantityBlocked":2},
+  {"materialId":"IMP-7002","plant":"WH-NORTH","quantityOnHand":16,"quantityBlocked":2},
+  {"materialId":"IMP-7003","plant":"WH-NORTH","quantityOnHand":28,"quantityBlocked":0},
+  {"materialId":"IMP-7004","plant":"WH-NORTH","quantityOnHand":22,"quantityBlocked":0},
+  {"materialId":"IMP-8001","plant":"WH-NORTH","quantityOnHand":14,"quantityBlocked":1},
+  {"materialId":"IMP-8002","plant":"WH-NORTH","quantityOnHand":160,"quantityBlocked":8},
+  {"materialId":"IMP-8003","plant":"WH-NORTH","quantityOnHand":40,"quantityBlocked":0}
+]

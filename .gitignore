@@ -1,0 +1,13 @@
+# Java
+server/target/
+*.class
+
+# Node
+client/node_modules/
+client/dist/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.log

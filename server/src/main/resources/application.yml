@@ -1,0 +1,59 @@
+spring:
+  application:
+    name: medsetgo-server
+  datasource:
+    url: jdbc:h2:mem:medsetgo;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8080
+
+medsetgo:
+  demo:
+    # Mounts the test-only status controls. Off in anything resembling production:
+    # with this false the endpoints and the panel do not exist.
+    allow-status-override: true
+  secrets:
+    # Encrypts integration credentials at rest. Demo value: in production this
+    # comes from a vault or KMS, never from the repository.
+    key: medsetgo-demo-only-secret-key
+  simulator:
+    # Mounts /sim: a pretend SAP (BAPI + OData), a pretend REST API and an OAuth
+    # server, so integrations can be configured and tested with no real ERP.
+    enabled: true
+    token-ttl-seconds: 3600
+  notifications:
+    # Outbox drain interval; the "mail server" is a log line in the demo.
+    email-tick-ms: 10000
+    # Surgery reminders: minute 5 of every hour (also once at startup).
+    reminder-cron: "0 5 * * * *"
+  integration:
+    scheduler:
+      enabled: true
+      tick-ms: 60000
+    # Default connector per capability for customers the admin has not configured.
+    # Per-customer choices ("mock" fixtures or the configured "api") are made on
+    # the admin integration page and stored in capability_binding.
+    connectors:
+      MATERIAL_CATALOG: mock
+      PARTNER: mock
+      STOCK: mock
+      GOODS_MOVEMENT: mock
+      BILLING: mock
+
+logging:
+  level:
+    com.medsetgo: INFO

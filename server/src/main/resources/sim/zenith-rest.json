@@ -1,0 +1,297 @@
+{
+ "products": [
+  {
+   "sku": "ZS-1001",
+   "title": "Acetabular Reamer Handle",
+   "category": "instrument",
+   "unit": "each",
+   "batch_tracked": false,
+   "price": {
+    "amount": 0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345010017"
+  },
+  {
+   "sku": "ZS-1002",
+   "title": "Femoral Broach Set Handle",
+   "category": "instrument",
+   "unit": "each",
+   "batch_tracked": false,
+   "price": {
+    "amount": 0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345010024"
+  },
+  {
+   "sku": "ZS-1003",
+   "title": "Glenoid Reamer",
+   "category": "instrument",
+   "unit": "each",
+   "batch_tracked": false,
+   "price": {
+    "amount": 0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345010031"
+  },
+  {
+   "sku": "ZS-2001",
+   "title": "Acetabular Cup 54mm",
+   "category": "implant",
+   "unit": "each",
+   "batch_tracked": true,
+   "price": {
+    "amount": 1850.0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345020016"
+  },
+  {
+   "sku": "ZS-2002",
+   "title": "Femoral Stem Size 12",
+   "category": "implant",
+   "unit": "each",
+   "batch_tracked": true,
+   "price": {
+    "amount": 2400.0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345020023"
+  },
+  {
+   "sku": "ZS-2003",
+   "title": "Ceramic Femoral Head 36mm",
+   "category": "implant",
+   "unit": "each",
+   "batch_tracked": true,
+   "price": {
+    "amount": 1320.0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345020030"
+  },
+  {
+   "sku": "ZS-2004",
+   "title": "Humeral Stem Size 8",
+   "category": "implant",
+   "unit": "each",
+   "batch_tracked": true,
+   "price": {
+    "amount": 2100.0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345020047"
+  },
+  {
+   "sku": "ZS-2005",
+   "title": "Glenoid Baseplate",
+   "category": "implant",
+   "unit": "each",
+   "batch_tracked": true,
+   "price": {
+    "amount": 1640.0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345020054"
+  },
+  {
+   "sku": "ZS-2006",
+   "title": "Bone Screw 6.5 x 30",
+   "category": "implant",
+   "unit": "each",
+   "batch_tracked": true,
+   "price": {
+    "amount": 95.0,
+    "currency": "USD"
+   },
+   "manufacturer": {
+    "name": "Zenith Surgical"
+   },
+   "gtin": "00812345020061"
+  }
+ ],
+ "kits": [
+  {
+   "code": "ZK-HIP",
+   "name": "Primary Hip Set",
+   "specialty": "HIP",
+   "turnaround_days": 2,
+   "components": [
+    {
+     "sku": "ZS-1001",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-1002",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2001",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2002",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2003",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2006",
+     "qty": 3,
+     "required": false
+    }
+   ]
+  },
+  {
+   "code": "ZK-SHOULDER",
+   "name": "Reverse Shoulder Set",
+   "specialty": "SHOULDER",
+   "turnaround_days": 3,
+   "components": [
+    {
+     "sku": "ZS-1003",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2004",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2005",
+     "qty": 1,
+     "required": true
+    },
+    {
+     "sku": "ZS-2006",
+     "qty": 4,
+     "required": true
+    }
+   ]
+  }
+ ],
+ "accounts": [
+  {
+   "id": "ACC-H1",
+   "display_name": "Mount Sinai Hospital",
+   "role": "hospital",
+   "address": {
+    "city": "New York",
+    "country": "US"
+   },
+   "hospital_id": null
+  },
+  {
+   "id": "ACC-H2",
+   "display_name": "Massachusetts General Hospital",
+   "role": "hospital",
+   "address": {
+    "city": "Boston",
+    "country": "US"
+   },
+   "hospital_id": null
+  },
+  {
+   "id": "ACC-S1",
+   "display_name": "Dr. Priya Raman",
+   "role": "surgeon",
+   "address": {
+    "city": "New York",
+    "country": "US"
+   },
+   "hospital_id": "ACC-H1"
+  },
+  {
+   "id": "ACC-S2",
+   "display_name": "Dr. Michael Chen",
+   "role": "surgeon",
+   "address": {
+    "city": "Boston",
+    "country": "US"
+   },
+   "hospital_id": "ACC-H2"
+  },
+  {
+   "id": "ACC-R1",
+   "display_name": "Jordan Ellis",
+   "role": "rep",
+   "address": {
+    "city": "New York",
+    "country": "US"
+   },
+   "hospital_id": null
+  }
+ ],
+ "inventory": [
+  {
+   "sku": "ZS-2001",
+   "warehouse": "NJ-01",
+   "on_hand": 24,
+   "reserved": 2
+  },
+  {
+   "sku": "ZS-2002",
+   "warehouse": "NJ-01",
+   "on_hand": 18,
+   "reserved": 0
+  },
+  {
+   "sku": "ZS-2003",
+   "warehouse": "NJ-01",
+   "on_hand": 30,
+   "reserved": 1
+  },
+  {
+   "sku": "ZS-2004",
+   "warehouse": "NJ-01",
+   "on_hand": 9,
+   "reserved": 0
+  },
+  {
+   "sku": "ZS-2005",
+   "warehouse": "NJ-01",
+   "on_hand": 11,
+   "reserved": 1
+  },
+  {
+   "sku": "ZS-2006",
+   "warehouse": "NJ-01",
+   "on_hand": 300,
+   "reserved": 20
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+[
+  {"id":"HOSP-01","name":"Apollo Speciality Hospital","type":"HOSPITAL","city":"Chennai","country":"IN","parentId":null},
+  {"id":"HOSP-02","name":"Fortis Hospital Bannerghatta","type":"HOSPITAL","city":"Bengaluru","country":"IN","parentId":null},
+  {"id":"HOSP-03","name":"Manipal Hospital Dwarka","type":"HOSPITAL","city":"New Delhi","country":"IN","parentId":null},
+  {"id":"SURG-01","name":"Dr. Anitha Raman","type":"SURGEON","city":"Chennai","country":"IN","parentId":"HOSP-01"},
+  {"id":"SURG-02","name":"Dr. Vikram Shah","type":"SURGEON","city":"Chennai","country":"IN","parentId":"HOSP-01"},
+  {"id":"SURG-03","name":"Dr. Leena Mathew","type":"SURGEON","city":"Bengaluru","country":"IN","parentId":"HOSP-02"},
+  {"id":"SURG-04","name":"Dr. Rohit Desai","type":"SURGEON","city":"New Delhi","country":"IN","parentId":"HOSP-03"},
+  {"id":"REP-01","name":"Karthik Nair","type":"SALES_REP","city":"Chennai","country":"IN","parentId":null},
+  {"id":"REP-02","name":"Sneha Iyer","type":"SALES_REP","city":"Bengaluru","country":"IN","parentId":null}
+]

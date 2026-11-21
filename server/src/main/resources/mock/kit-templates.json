@@ -1,0 +1,334 @@
+[
+  {
+    "id": "SP_1",
+    "name": "Spine Posterior Fixation Set",
+    "specialty": "SPINE",
+    "description": "Pedicle screw and rod construct for posterior lumbar fixation.",
+    "turnaroundDays": 3,
+    "bom": [
+      {
+        "materialId": "INS-1001",
+        "materialName": "Pedicle Screw Driver",
+        "type": "INSTRUMENT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "INS-1002",
+        "materialName": "Rod Bender",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-1003",
+        "materialName": "Tap 4.5mm",
+        "type": "INSTRUMENT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "INS-1004",
+        "materialName": "Lamina Distractor",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "INS-1005",
+        "materialName": "Pedicle Awl",
+        "type": "INSTRUMENT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "INS-1006",
+        "materialName": "Depth Gauge",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "INS-1007",
+        "materialName": "Screwdriver T-Handle",
+        "type": "INSTRUMENT",
+        "quantity": 2,
+        "critical": false
+      },
+      {
+        "materialId": "INS-1008",
+        "materialName": "Trial Rod Set",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-5001",
+        "materialName": "Pedicle Screw 5.5 x 40mm Ti",
+        "type": "IMPLANT",
+        "quantity": 8,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-5002",
+        "materialName": "Pedicle Screw 5.5 x 45mm Ti",
+        "type": "IMPLANT",
+        "quantity": 8,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-5003",
+        "materialName": "Pedicle Screw 6.5 x 45mm Ti",
+        "type": "IMPLANT",
+        "quantity": 6,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-5004",
+        "materialName": "Spinal Rod Ti 5.5 x 80mm",
+        "type": "IMPLANT",
+        "quantity": 4,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-5005",
+        "materialName": "Set Screw 5.5",
+        "type": "IMPLANT",
+        "quantity": 16,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-5006",
+        "materialName": "Cross Connector 40-60mm",
+        "type": "IMPLANT",
+        "quantity": 2,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "SP_2",
+    "name": "Cervical Plating Set",
+    "specialty": "SPINE",
+    "description": "Anterior cervical discectomy and fusion plating system.",
+    "turnaroundDays": 3,
+    "bom": [
+      {
+        "materialId": "INS-2001",
+        "materialName": "Cervical Plate Holder",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-2002",
+        "materialName": "Drill Guide 14mm",
+        "type": "INSTRUMENT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "INS-2003",
+        "materialName": "Cervical Depth Probe",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "INS-1007",
+        "materialName": "Screwdriver T-Handle",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-6001",
+        "materialName": "Cervical Plate 4-Hole 24mm",
+        "type": "IMPLANT",
+        "quantity": 3,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-6002",
+        "materialName": "Cervical Screw 4.0 x 14mm",
+        "type": "IMPLANT",
+        "quantity": 12,
+        "critical": true
+      }
+    ]
+  },
+  {
+    "id": "KN_1",
+    "name": "Total Knee Arthroplasty Set",
+    "specialty": "ORTHOPAEDIC",
+    "description": "Cruciate retaining total knee replacement instrumentation and implants.",
+    "turnaroundDays": 4,
+    "bom": [
+      {
+        "materialId": "INS-3001",
+        "materialName": "Femoral Cutting Block",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-3002",
+        "materialName": "Tibial Alignment Guide",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-3003",
+        "materialName": "Trial Insert Handle",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "INS-3004",
+        "materialName": "Patellar Reamer",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-7001",
+        "materialName": "Femoral Component Size 4 CR",
+        "type": "IMPLANT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-7002",
+        "materialName": "Tibial Tray Size 4",
+        "type": "IMPLANT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-7003",
+        "materialName": "Tibial Insert 10mm CR",
+        "type": "IMPLANT",
+        "quantity": 3,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-7004",
+        "materialName": "Patellar Button 32mm",
+        "type": "IMPLANT",
+        "quantity": 2,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "TR_1",
+    "name": "Femoral Nailing Trauma Set",
+    "specialty": "TRAUMA",
+    "description": "Antegrade femoral intramedullary nailing system.",
+    "turnaroundDays": 3,
+    "bom": [
+      {
+        "materialId": "INS-4001",
+        "materialName": "Nail Insertion Handle",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-4002",
+        "materialName": "Flexible Reamer Set 9-13mm",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-4003",
+        "materialName": "Distal Targeting Device",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": true
+      },
+      {
+        "materialId": "INS-1006",
+        "materialName": "Depth Gauge",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-8001",
+        "materialName": "Femoral Nail 10 x 380mm",
+        "type": "IMPLANT",
+        "quantity": 2,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-8002",
+        "materialName": "Locking Screw 5.0 x 40mm",
+        "type": "IMPLANT",
+        "quantity": 8,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-8003",
+        "materialName": "Nail End Cap",
+        "type": "IMPLANT",
+        "quantity": 2,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "id": "SP_3",
+    "name": "Lumbar Implant Caddy",
+    "specialty": "SPINE",
+    "description": "Overflow implant caddy carried alongside the posterior fixation set on long constructs.",
+    "turnaroundDays": 2,
+    "bom": [
+      {
+        "materialId": "INS-1007",
+        "materialName": "Screwdriver T-Handle",
+        "type": "INSTRUMENT",
+        "quantity": 1,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-5001",
+        "materialName": "Pedicle Screw 5.5 x 40mm Ti",
+        "type": "IMPLANT",
+        "quantity": 6,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-5002",
+        "materialName": "Pedicle Screw 5.5 x 45mm Ti",
+        "type": "IMPLANT",
+        "quantity": 6,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-5003",
+        "materialName": "Pedicle Screw 6.5 x 45mm Ti",
+        "type": "IMPLANT",
+        "quantity": 6,
+        "critical": false
+      },
+      {
+        "materialId": "IMP-5004",
+        "materialName": "Spinal Rod Ti 5.5 x 80mm",
+        "type": "IMPLANT",
+        "quantity": 4,
+        "critical": true
+      },
+      {
+        "materialId": "IMP-5005",
+        "materialName": "Set Screw 5.5",
+        "type": "IMPLANT",
+        "quantity": 24,
+        "critical": true
+      }
+    ]
+  }
+]
