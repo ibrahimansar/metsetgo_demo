@@ -29,6 +29,21 @@ every boot with nine cases spread across every lifecycle stage.
 Tests: `cd server && mvn test` (lifecycle, integration hub over HTTP against the built-in
 ERP simulator, and access control).
 
+## Deploying (Railway)
+
+The repository deploys as a single service. The `Dockerfile` builds the React client,
+bundles it into the Spring Boot jar, and the jar serves the app and `/api` on `$PORT`.
+`railway.json` tells Railway to use it.
+
+1. In Railway: New project → Deploy from GitHub repo → pick this repository.
+2. Settings → Networking → Generate domain.
+3. Optional variable: `MEDSETGO_SECRET_KEY` (any long random string) to encrypt stored
+   integration credentials with your own key instead of the demo default.
+
+The database is in-memory, so every deploy or restart reseeds the demo data and signs
+everyone out. The demo accounts are listed on the sign-in page. `H2_CONSOLE_ENABLED=true`
+turns the database console back on; leave it off on a public URL.
+
 ## The architectural bet
 
 **MedsetGo owns the process. It does not own the master data.**

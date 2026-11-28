@@ -11,3 +11,4 @@ client/dist/
 .vscode/
 .DS_Store
 *.log
+server/src/main/resources/static/

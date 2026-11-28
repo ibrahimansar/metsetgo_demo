@@ -12,14 +12,18 @@ spring:
     open-in-view: false
   h2:
     console:
-      enabled: true
+      # Off unless asked for: on a public host it would hand out the whole database.
+      enabled: ${H2_CONSOLE_ENABLED:false}
       path: /h2-console
   jackson:
     serialization:
       write-dates-as-timestamps: false
 
 server:
-  port: 8080
+  # Railway (and most hosts) say which port to listen on through PORT.
+  port: ${PORT:8080}
+  # Behind the host's proxy: trust X-Forwarded-* so links and redirects use the public https URL.
+  forward-headers-strategy: framework
 
 medsetgo:
   demo:
@@ -29,7 +33,7 @@ medsetgo:
   secrets:
     # Encrypts integration credentials at rest. Demo value: in production this
     # comes from a vault or KMS, never from the repository.
-    key: medsetgo-demo-only-secret-key
+    key: ${MEDSETGO_SECRET_KEY:medsetgo-demo-only-secret-key}
   simulator:
     # Mounts /sim: a pretend SAP (BAPI + OData), a pretend REST API and an OAuth
     # server, so integrations can be configured and tested with no real ERP.
