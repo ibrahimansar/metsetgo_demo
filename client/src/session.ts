@@ -13,6 +13,8 @@ export interface SessionUser {
   roles: string[];
   permissions: string[];
   partnerId: string | null;
+  /** Holds the customer administrator role: may grant any permission, including booking. */
+  administrator?: boolean;
 }
 
 export interface Session {

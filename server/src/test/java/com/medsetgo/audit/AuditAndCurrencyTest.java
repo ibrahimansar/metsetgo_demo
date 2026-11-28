@@ -208,7 +208,7 @@ class AuditAndCurrencyTest {
             String tenant = newTenant("bill");
             String boss = http.login(tenant + ".admin", "secret1");
             http.put(boss, "/api/settings/currency", Map.of("baseCurrency", "USD", "locale", "en-US")).expect(200);
-            String caseId = http.post(boss, "/api/bookings", Map.of("hospitalId", "HOSP-01", "surgeonId", "SURG-01", "repId", "REP-01",
+            String caseId = http.post(http.salesRep(boss, tenant + ".rep"), "/api/bookings", Map.of("hospitalId", "HOSP-01", "surgeonId", "SURG-01", "repId", "REP-01",
                     "surgeryDate", LocalDate.now().plusDays(5).toString(), "notes", "",
                     "items", List.of(Map.of("itemType", "MATERIAL", "itemId", "IMP-5005", "quantity", 4)))).expect(200).json().at("/reservations/0/id").asText();
 

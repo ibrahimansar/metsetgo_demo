@@ -11,7 +11,7 @@ export default function Team() {
         <div>
           <h1>Team &amp; roles</h1>
           <div className="topbar-sub">
-            Who can sign in for {session?.user.tenantName} and what each role may do. You can only grant permissions you hold yourself.
+            Who can sign in for {session?.user.tenantName} and what each role may do.{session?.user.administrator ? "" : " You can only grant permissions you hold yourself."}
           </div>
         </div>
       </div>
@@ -19,7 +19,7 @@ export default function Team() {
         <AccessManager
           api={teamApi}
           me={session?.user.username ?? null}
-          granted={session?.user.permissions ?? []}
+          granted={session?.user.administrator ? null : session?.user.permissions ?? []}
           canUsers={can("USERS_MANAGE")}
           canRoles={can("ROLES_MANAGE")}
         />

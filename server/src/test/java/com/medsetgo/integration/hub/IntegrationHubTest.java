@@ -379,7 +379,7 @@ class IntegrationHubTest {
             String user = http.login(tenant + ".user", "secret1");
 
             // Loose implants only: no trays needed, so the case can run straight to invoicing.
-            JsonNode booked = http.post(user, "/api/bookings", Map.of("hospitalId", "100002", "surgeonId", "200002", "repId", "300002",
+            JsonNode booked = http.post(http.salesRep(user, tenant + ".rep"), "/api/bookings", Map.of("hospitalId", "100002", "surgeonId", "200002", "repId", "300002",
                     "surgeryDate", LocalDate.now().plusDays(3).toString(), "notes", "",
                     "items", List.of(Map.of("itemType", "MATERIAL", "itemId", "300205", "quantity", 3)))).expect(200).json();
             String caseId = booked.at("/reservations/0/id").asText();
@@ -393,7 +393,7 @@ class IntegrationHubTest {
             assertThat(detail.get("goodsIssueDocument").asText()).startsWith("49");
             assertThat(detail.toString()).contains("for EUR ");
             assertThat(list(detail.get("timeline"))).allSatisfy(e ->
-                    assertThat(e.get("actor").asText()).as("actor is the signed-in user").isEqualTo(tenant + ".user"));
+                    assertThat(e.get("actor").asText()).as("actor is the signed-in user").isEqualTo(e.get("type").asText().equals("CASE_BOOKED") ? tenant + ".rep" : tenant + ".user"));
 
             ObjectNode issue = new ArrayList<>(sim.received).reversed().stream()
                     .filter(r -> r.get("operation").asText().equals("BAPI_GOODSMVT_CREATE")
@@ -426,7 +426,7 @@ class IntegrationHubTest {
             http.put(admin, "/api/admin/tenants/" + tenant + "/endpoints/" + gm.get("id").asText(), update).expect(200);
 
             String user = http.login(tenant + ".user", "secret1");
-            String caseId = http.post(user, "/api/bookings", Map.of("hospitalId", "100001", "surgeonId", "200001", "repId", "300001",
+            String caseId = http.post(http.salesRep(user, tenant + ".rep"), "/api/bookings", Map.of("hospitalId", "100001", "surgeonId", "200001", "repId", "300001",
                     "surgeryDate", LocalDate.now().plusDays(3).toString(), "notes", "",
                     "items", List.of(Map.of("itemType", "MATERIAL", "itemId", "300203", "quantity", 2)))).expect(200).json().at("/reservations/0/id").asText();
             Http.Response failed = http.post(user, "/api/cases/" + caseId + "/demo/advance-to", Map.of("status", "DISPATCHED"));
@@ -579,7 +579,7 @@ class IntegrationHubTest {
             JsonNode reps = http.get(user, "/api/master/partners?type=SALES_REP").expect(200).json();
             assertThat(list(reps)).extracting(r -> r.get("name").asText()).containsExactly("Jordan Ellis");
 
-            String caseId = http.post(user, "/api/bookings", Map.of("hospitalId", "ACC-H1", "surgeonId", "ACC-S1", "repId", "ACC-R1",
+            String caseId = http.post(http.salesRep(user, tenant + ".rep"), "/api/bookings", Map.of("hospitalId", "ACC-H1", "surgeonId", "ACC-S1", "repId", "ACC-R1",
                     "surgeryDate", LocalDate.now().plusDays(4).toString(), "notes", "",
                     "items", List.of(Map.of("itemType", "MATERIAL", "itemId", "ZS-2006", "quantity", 5)))).expect(200).json().at("/reservations/0/id").asText();
             JsonNode invoiced = http.post(user, "/api/cases/" + caseId + "/demo/advance-to", Map.of("status", "INVOICED")).expect(200).json();

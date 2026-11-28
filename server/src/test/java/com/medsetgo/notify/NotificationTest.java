@@ -81,7 +81,7 @@ class NotificationTest {
 
     @Test
     void theAssignedRepHearsAboutTheBookingOnceNotPerItem() {
-        Booked b = book(boss, 30, "300203", "300205");
+        Booked b = book(http.salesRep(boss, "acme.rep2"), 30, "300203", "300205");
         assertThat(inboxFor(rep, b.bookingId())).singleElement().satisfies(n -> {
             assertThat(n.get("title").asText()).endsWith("placed for you");
             assertThat(n.get("link").asText()).isEqualTo("/bookings/" + b.bookingId());
@@ -115,7 +115,7 @@ class NotificationTest {
     @Test
     void preferencesSilenceACategoryButNeverACriticalAlert() {
         http.put(cs, "/api/notifications/preferences", List.of(Map.of("category", "FINANCE", "inApp", false, "email", false))).expect(200);
-        String caseId = book(boss, 30);
+        String caseId = book(http.salesRep(boss, "acme.rep2"), 30);
         http.post(boss, "/api/cases/" + caseId + "/demo/advance-to", Map.of("status", "INSPECTED")).expect(200);
         assertThat(inboxFor(cs, caseId)).as("FINANCE switched off").noneMatch(n -> n.get("category").asText().equals("FINANCE"));
 

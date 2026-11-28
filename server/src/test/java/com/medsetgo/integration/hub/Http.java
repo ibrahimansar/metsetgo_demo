@@ -35,6 +35,22 @@ public class Http {
                 .expect(200).json().get("token").asText();
     }
 
+    /**
+     * Signs in a sales rep of the administrator's customer, creating one on first use:
+     * administrators do not place bookings themselves.
+     */
+    public String salesRep(String adminToken, String username) {
+        com.fasterxml.jackson.databind.JsonNode roles = get(adminToken, "/api/team/roles").expect(200).json();
+        String roleId = null;
+        for (com.fasterxml.jackson.databind.JsonNode r : roles) {
+            if (r.get("key").asText().equals("sales-rep")) roleId = r.get("id").asText();
+        }
+        Response created = post(adminToken, "/api/team/users", java.util.Map.of("username", username, "password", "secret1",
+                "roleIds", java.util.List.of(roleId)));
+        if (created.status() != 200 && created.status() != 409 && created.status() != 400) created.expect(200);
+        return login(username, "secret1");
+    }
+
     public Response get(String token, String path) {
         return send(token, "GET", path, null);
     }

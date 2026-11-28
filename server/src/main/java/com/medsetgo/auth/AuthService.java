@@ -104,6 +104,6 @@ public class AuthService {
                 : tenants.findById(account.getTenantId()).map(Tenant::getName).orElse(account.getTenantId());
         return new Principal(account.getUsername(), account.getDisplayName(), account.getRole(),
                 account.getTenantId(), tenantName, access.roleNames(account), access.permissions(account),
-                account.getPartnerId());
+                account.getPartnerId(), access.administers(account));
     }
 }

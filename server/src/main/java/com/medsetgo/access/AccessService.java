@@ -156,7 +156,7 @@ public class AccessService {
         if (request.permissions() != null) {
             Set<Permission> next = requirePermissions(request.permissions());
             if (role.isLocked() && !next.equals(role.getPermissions())) {
-                throw new ApiErrors.BadRequest("'%s' is locked to every permission so this customer can always administer itself".formatted(role.getName()));
+                throw new ApiErrors.BadRequest("'%s' is locked so this customer can always administer itself".formatted(role.getName()));
             }
             // Only what is being added has to be within the actor's reach; removing is always allowed.
             Set<Permission> added = EnumSet.copyOf(next);
@@ -318,6 +318,12 @@ public class AccessService {
                 .map(TenantRole::getName).sorted().toList();
     }
 
+    /** Whether this user holds the customer's locked administrator role. */
+    public boolean administers(UserAccount account) {
+        if (account.getTenantId() == null || account.getRoleIds().isEmpty()) return false;
+        return roles.findByTenantIdAndIdIn(account.getTenantId(), account.getRoleIds()).stream().anyMatch(TenantRole::isLocked);
+    }
+
     /** No change may leave a customer with users but nobody able to manage them. */
     void ensureAdministrable(String tenantId) {
         List<UserAccount> members = users.findByTenantIdOrderByUsernameAsc(tenantId);
@@ -332,6 +338,8 @@ public class AccessService {
 
     private void requireGrantable(Principal actor, Set<Permission> wanted) {
         if (actor == null || actor.isAdmin()) return;
+        // The customer administrator does not book, but hands booking out to reps.
+        if (actor.administrator()) return;
         Set<Permission> missing = EnumSet.noneOf(Permission.class);
         missing.addAll(wanted);
         missing.removeAll(actor.permissions());

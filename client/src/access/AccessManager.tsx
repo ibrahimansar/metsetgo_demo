@@ -387,7 +387,7 @@ function RoleEditor({
     <Card
       title={role ? role.name : seed ? "New role (from a copy)" : "New role"}
       subtitle={role?.locked
-        ? "Locked: always holds every permission, so this customer can never lock itself out."
+        ? "Locked: can always manage users and roles, so this customer can never lock itself out. Placing bookings is left to reps."
         : template ? `Default role. ${role?.modified ? "Changed from the default." : "As shipped."}` : role ? "Custom role for this customer." : "Pick what this role may do."}
       actions={role && (
         <div className="btn-row">

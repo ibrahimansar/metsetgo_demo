@@ -404,7 +404,7 @@ function Actions({
           disabled={busy}
           onClick={() => act(() => api.cancel(caseId, "Surgery cancelled by the hospital"))}
         >
-          Cancel case
+          Cancel reservation
         </button>
       )}
       {hidden > 0 && allowed.length === 0 && <span className="faint">Next step is for another role</span>}

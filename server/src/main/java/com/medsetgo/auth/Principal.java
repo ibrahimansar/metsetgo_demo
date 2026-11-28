@@ -18,7 +18,9 @@ public record Principal(
         List<String> roles,
         Set<Permission> permissions,
         /** The sales-rep partner this user is, if any: "my cases" are the ones assigned to it. */
-        String partnerId
+        String partnerId,
+        /** Holds the customer's locked administrator role: may hand out any permission, even ones it lacks. */
+        boolean administrator
 ) {
 
     public boolean isAdmin() {

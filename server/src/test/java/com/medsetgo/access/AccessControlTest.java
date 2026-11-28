@@ -79,9 +79,13 @@ class AccessControlTest {
         JsonNode roles = http.get(admin, "/api/admin/tenants/" + tenant + "/roles").expect(200).json();
         assertThat(list(roles)).extracting(r -> r.get("key").asText())
                 .containsExactlyInAnyOrder("customer-admin", "sales-rep", "customer-service");
-        JsonNode me = http.get(http.login(tenant + ".admin", "secret1"), "/api/me").expect(200).json();
+        String admin = http.login(tenant + ".admin", "secret1");
+        JsonNode me = http.get(admin, "/api/me").expect(200).json();
         assertThat(me.get("roles").get(0).asText()).isEqualTo("Customer administrator");
-        assertThat(me.get("permissions")).hasSize(Permission.values().length);
+        assertThat(me.get("permissions")).hasSize(Permission.values().length - 1);
+        assertThat(me.get("permissions").toString()).as("administrators do not place bookings").doesNotContain("\"CASE_BOOK\"");
+        assertThat(http.post(admin, "/api/bookings", Map.of()).status()).isEqualTo(403);
+        assertThat(http.salesRep(admin, tenant + ".rep")).as("but still creates reps who do").isNotBlank();
     }
 
     @Test
@@ -112,10 +116,11 @@ class AccessControlTest {
         assertThat(http.get(cs, "/api/bookings").status()).isEqualTo(200);
         assertThat(http.get(cs, "/api/cases/" + caseId).status()).isEqualTo(200);
         assertThat(http.post(cs, "/api/cases/" + caseId + "/reserve", null).status()).isEqualTo(200);
-        assertThat(http.post(cs, "/api/cases/" + caseId + "/set-build/start", null).status()).isEqualTo(200);
+        assertThat(http.post(cs, "/api/cases/" + caseId + "/set-build/start", null).status()).as("set build is not customer service work").isEqualTo(403);
         assertThat(http.get(cs, "/api/kits").status()).isEqualTo(200);
         assertThat(http.get(cs, "/api/pending-reservations").status()).isEqualTo(200);
         assertThat(http.get(cs, "/api/team/users").status()).isEqualTo(403);
+        assertThat(http.get(cs, "/api/integration/bindings").status()).as("data sources are for administrators").isEqualTo(403);
         // Everyone signed in can read master data and the dashboard: booking screens need them.
         assertThat(http.get(rep, "/api/master/partners").status()).isEqualTo(200);
         assertThat(http.get(rep, "/api/dashboard").status()).isEqualTo(200);
@@ -208,7 +213,7 @@ class AccessControlTest {
         assertThat(changed.get("modified").asBoolean()).isTrue();
         JsonNode reset = http.post(boss, "/api/team/roles/" + service + "/reset", null).expect(200).json();
         assertThat(reset.get("modified").asBoolean()).isFalse();
-        assertThat(reset.get("permissions")).hasSize(14);
+        assertThat(reset.get("permissions")).hasSize(12);
         // Another customer's defaults are untouched by any of this.
         assertThat(list(http.get(admin, "/api/admin/tenants/acme/roles").json()))
                 .filteredOn(r -> r.get("key").asText().equals("customer-service"))
