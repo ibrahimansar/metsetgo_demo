@@ -5,8 +5,7 @@
 FROM node:20-alpine AS client
 WORKDIR /app/client
 COPY client/package.json client/package-lock.json ./
-# The lockfile was written against a private registry; fetch from the public one.
-RUN npm ci --registry=https://registry.npmjs.org --replace-registry-host=always --no-audit --no-fund
+RUN npm ci --no-audit --no-fund
 COPY client/ ./
 RUN npm run build
 
